@@ -24,6 +24,8 @@
   <a href="#contributing">Contribute</a>
 </p>
 
+<a href="./paper/When_Models_Build_Their_Own_Machines.pdf"><img src="assets/first-page.png" alt="First page of the survey: When Models Build Their Own Machines" width="88%"></a>
+
 </div>
 
 Every model runs on a machine it did not design. That is starting to change: language models now write RTL, tune kernels, run EDA flows and help design the chips that train and serve them. This list collects the **460 works** mapped in our survey and tags each with the layer it acts on and how much of the R&D loop the AI runs.

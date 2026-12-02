@@ -24,4 +24,6 @@
   <a href="#contributing">Contribute</a>
 </p>
 
+<a href="./paper/When_Models_Build_Their_Own_Machines.pdf"><img src="assets/first-page.png" alt="First page of the survey: When Models Build Their Own Machines" width="88%"></a>
+
 </div>
